@@ -30,10 +30,7 @@ job:
           alias: app-insights-connection-string
         - name: spring-mail-password
           alias: spring.mail.password
-        - name: idam-caseworker-superuser-username
-          alias: IDAM_CASEWORKER_SUPERUSER_USERNAME
-        - name: idam-caseworker-superuser-password
-          alias: IDAM_CASEWORKER_SUPERUSER_PASSWORD
+
   environment:
     CASE_MAINTENANCE_SERVICE_API_BASEURL: "http://div-cms-{{ .Values.global.environment }}.service.core-compute-{{ .Values.global.environment }}.internal"
     PAYMENT_API_BASEURL: "http://payment-api-{{ .Values.global.environment }}.service.core-compute-{{ .Values.global.environment }}.internal"
